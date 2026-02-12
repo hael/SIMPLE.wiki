@@ -73,11 +73,11 @@
          * scale
          * stack
          * stackops
-# # MASKING
+## MASKING
          * auto_spher_mask
          * automask2D
          * mask
-# # ORIENTATION PROCESSING
+## ORIENTATION PROCESSING
          * make_oris
          * orisops
          * oristats
@@ -94,7 +94,7 @@
 ## RESOLUTION ESTIMATION
          * fsc
          * clin_fsc
-# # SIMULATION
+## SIMULATION
          * pdb2mrc
          * simulate_movie
          * simulate_noise
