@@ -115,7 +115,7 @@
          * volops
          ## MODEL ANALYSIS PROGRAMS
          * model_validation
- SIMPLE_TEST
+ # SIMPLE_TEST
          ## HIGH-LEVEL
          * test_mini_stream
          * test_sim_workflow
