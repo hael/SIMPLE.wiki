@@ -1,5 +1,5 @@
-SIMPLE
-# # PROJECT MANAGEMENT
+# SIMPLE
+## PROJECT MANAGEMENT
          * assign_optics_groups
          * export_relion
          * export_starproject
@@ -18,7 +18,7 @@ SIMPLE
          * selection
          * update_project
          * zero_project_shifts
-# # PRE-PROCESSING
+## PRE-PROCESSING
          * preprocess
          * extract
          * reextract
@@ -26,7 +26,7 @@ SIMPLE
          * gen_pspecs_and_thumbs
          * ctf_estimate
          * pick
-# # CLUSTER2D WORKFLOWS
+## CLUSTER2D WORKFLOWS
          * abinitio2D
          * cleanup2D
          * cluster2D
@@ -42,7 +42,7 @@ SIMPLE
          * select_clusters
          * write_classes
          * write_mic_filetab
-# # AB INITIO 3D RECONSTRUCTION
+## AB INITIO 3D RECONSTRUCTION
          * abinitio3D
          * abinitio3D_cavgs
          * estimate_lpstages
@@ -54,17 +54,17 @@ SIMPLE
          * reconstruct3D
          * postprocess
          * automask
-# # DENOISING
+## DENOISING
          * icm2D
          * icm3D
          * ppca_denoise
          * ppca_denoise_classes
          * ppca_volvar
-# # FILTERING
+## FILTERING
          * filter
          * uniform_filter2D
          * uniform_filter3D
-# # GENERAL IMAGE PROCESSING
+## GENERAL IMAGE PROCESSING
          * binarize
          * convert
          * ctf_phaseflip
@@ -82,16 +82,16 @@ SIMPLE
          * orisops
          * oristats
          * vizoris
-# # PARALLEL UTILITIES
+## PARALLEL UTILITIES
          * split_
          * split_stack
-# # PRINT INFO
+## PRINT INFO
          * info_image
          * info_stktab
          * print_dose_weights
          * print_fsc
          * print_magic_boxes
-# # RESOLUTION ESTIMATION
+## RESOLUTION ESTIMATION
          * fsc
          * clin_fsc
 # # SIMULATION
@@ -99,28 +99,28 @@ SIMPLE
          * simulate_movie
          * simulate_noise
          * simulate_particles
-# # STREAM VALIDATION
+## STREAM VALIDATION
          * mini_stream
          * check_refpick
-# # SYMMETRY
+## SYMMETRY
          * symaxis_search
          * symmetrize_map
          * symmetry_test
-# # VOLUME DOCKING
+## VOLUME DOCKING
          * dock_volpair
          * volanalyze
-# # VOLUME PROCESSING
+## VOLUME PROCESSING
          * center
          * reproject
          * volops
-# # MODEL ANALYSIS PROGRAMS
+## MODEL ANALYSIS PROGRAMS
          * model_validation
 
 # SIMPLE_TEST
-# # HIGH-LEVEL
+## HIGH-LEVEL
          * test_mini_stream
          * test_sim_workflow
-# # INPUT/OPTPUT:
+## INPUT/OPTPUT:
          * test_imgfile
          * test_io
          * test_io_parallel
@@ -130,17 +130,17 @@ SIMPLE
          * test_starfile
          * test_star_export
          * test_inside_write
-# # NETWORK:
+## NETWORK:
          * test_socket_client
          * test_socket_server
          * test_socket_io
          * test_socket_comm_distr
-# # PARALLEL
+## PARALLEL
          * test_openmp
          * test_openacc
          * test_coarrays
          * test_simd
-# # FFT
+## FFT
          * test_phasecorr
          * test_order_corr
          * test_gencorrs_fft
@@ -150,14 +150,14 @@ SIMPLE
          * test_corrs2weights
          * test_rank_weights
          * test_rotate_ref
-# # GEOMETRY
+## GEOMETRY
          * test_angres
          * test_ori
          * test_oris
          * test_uniform_euler
          * test_uniform_rot
          * test_sym
-# # MASKS
+## MASKS
          * test_mask
          * test_msk_routines
          * test_otsu
@@ -166,19 +166,19 @@ SIMPLE
          * test_nano_mask
          * test_ptcl_center
          * test_image_bin
-# # OPTIMIZE
+## OPTIMIZE
          * test_lbfgsb
          * test_lbfgsb_cosine
          * test_opt_lp
          * test_lplims
          * test_lpstages
          * test_tree_srch
-# # NUMERICS
+## NUMERICS
          * test_eigh
          * test_kbinterpol_fast
          * test_neigh
          * test_maxnloc
-# # UTILS
+## UTILS
          * test_cmdline
          * test_stringmatch
          * test_ansi_colors
@@ -187,7 +187,7 @@ SIMPLE
          * test_install
          * test_nice
          * test_binoris_io
-# # STATS
+## STATS
          * test_binoris
          * test_clustering
          * test_pca_all
@@ -209,7 +209,7 @@ SIMPLE
          * sieve_cavgs
 
 # SINGLE   
-# # PROJECT MANAGEMENT PROGRAMS
+## PROJECT MANAGEMENT PROGRAMS
          * new_project !REPEATED
          * update_project !REPEATED
          * print_project_info !REPEATED
@@ -218,13 +218,13 @@ SIMPLE
          * import_particles !REPEATED
          * tseries_import_particles !REPEATED
          * prune_project !REPEATED
-# # TIME-SERIES PRE-PROCESSING PROGRAMS
+## TIME-SERIES PRE-PROCESSING PROGRAMS
          * tseries_make_pickavg
          * tseries_motion_correct
          * track_particles
          * graphene_subtr
          * denoise_trajectory
-# # PARTICLE 3D RECONSTRUCTION PROGRAMS
+## PARTICLE 3D RECONSTRUCTION PROGRAMS
          * analysis2D_nano
          * center2D_nano
          * cluster2D_nano
@@ -239,12 +239,12 @@ SIMPLE
          * autorefine3D_nano
          * trajectory_reconstruct3D
          * trajectory_swap_stack
-# # VALIDATION PROGRAMS
+## VALIDATION PROGRAMS
          * vizoris !REPATED
          * cavgsproc_nano
          * cavgseoproc_nano
          * ptclsproc_nano
-# # MODEL BULDING/ANALYSIS PROGRAMS
+## MODEL BULDING/ANALYSIS PROGRAMS
          * pdb2mrc  !REPEATED
          * conv_atom_denoise
          * detect_atoms
