@@ -17,7 +17,7 @@
 * simple_test_socket_client.f90
 * simple_test_socket_server.f90
 * simple_test_socket_io.f90
-* test_socket_comm_distr.f90
+* simple_test_socket_comm_distr.f90
 
 # Parallel (OpenMP, OpenACC, coarrays, SIMD)
 * simple_test_openmp.f90
