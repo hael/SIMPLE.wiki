@@ -1,5 +1,5 @@
-# SIMPLE
-         ## PROJECT MANAGEMENT
+# # SIMPLE
+##          ## PROJECT MANAGEMENT
          * assign_optics_groups
          * export_relion
          * export_starproject
