@@ -1,6 +1,6 @@
 # Highlevel(end-to-end / workflow tests)
 * simple_test_mini_stream.f90
-* simple_test_sim_workflow.f90
+* simple_test_simulated_workflow.f90
 
 # IO (files, formats, stacks, STAR/MRC, parallel IO)
 * simple_test_imgfile.f90
