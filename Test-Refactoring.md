@@ -33,7 +33,7 @@
 * starfile_test
 
 # Masks (masking, segmentation, spatial bounds) 
-* bounds_from_mask3D
+* bounds_from_mask3D_test
 * graphene_mask
 * image_bin
 * mask
