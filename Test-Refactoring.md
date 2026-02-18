@@ -74,15 +74,15 @@
 * ctf_test
 * eo_diff
 * extr_frac
-* multinomal
+* multinomal_test
 * pca_all
 * pca_imgvar
 * sp_project
 
 # Utils (CLI, strings, infrastructure, stats/ML-lite, misc) 
 * ansi_colors
-* binoris
-* binoris_io
+* binoris_test
+* binoris_io_test
 * cmdline
 * install
 * nice
