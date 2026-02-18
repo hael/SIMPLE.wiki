@@ -1,91 +1,92 @@
+# FFT (FFT-based correlation, frequency-domain ops) 
+* corrs2weights_test
+* eval_polarftcc
+* ft_expanded
+* gencorrs_fft
+* order_corr
+* phasecorr
+* polarops
+* rank_weights
+* rotate_ref
+
+# Geometry (orientations, rotations, symmetry, Euler angles) 
+* angres
+* ori_test
+* oris_test
+* sym_test
+* uniform_euler
+* uniform_rot
+
 # Highlevel(end-to-end / workflow tests)
-* simple_test_mini_stream.f90
-* simple_test_simulated_workflow.f90
+* mini_stream
+* simulated_workflow
 
 # IO (files, formats, stacks, STAR/MRC, parallel IO)
-* simple_test_imgfile.f90
-* simple_test_io.f90
-* simple_test_io_parallel.f90
-* simple_test_stack_io.f90
-* simple_test_mrc_validation.f90
-* simple_test_mrc2jpeg.f90
-* simple_test_starfile.f90
-* simple_test_star_export.f90
-* simple_test_inside_write.f90
+* imgfile
+* inside_write
+* io
+* io_parallel
+* mrc2jpeg
+* mrc_validation
+* stack_io
+* star_export
+* starfile_test
 
-# Network (sockets, IPC, distributed communication)
-* simple_test_socket_client.f90
-* simple_test_socket_server.f90
-* simple_test_socket_io.f90
-* simple_test_socket_comm_distr.f90
+# Masks (masking, segmentation, spatial bounds) 
+* bounds_from_mask3D
+* graphene_mask
+* image_bin
+* mask
+* msk_routines
+* nano_mask
+* otsu_test
+* ptcl_center
 
-# Parallel (OpenMP, OpenACC, coarrays, SIMD)
-* simple_test_openmp.f90
-* simple_test_openacc.f90
-* simple_test_coarrays.f90
-* simple_test_simd.f90
-
-# FFT (FFT-based correlation, frequency-domain ops)
-* simple_test_phasecorr.f90
-* simple_test_order_corr.f90
-* simple_test_gencorrs_fft.f90
-* simple_test_ft_expanded.f90
-* simple_test_eval_polarftcc.f90
-* simple_test_polarops.f90
-* simple_test_corrs2weights.f90
-* simple_test_rank_weights.f90
-* simple_test_rotate_ref.f90
-
-# Geometry (orientations, rotations, symmetry, Euler angles)
-* simple_test_angres.f90
-* simple_test_ori.f90
-* simple_test_oris.f90
-* simple_test_uniform_euler.f90
-* simple_test_uniform_rot.f90
-* simple_test_sym.f90
-
-# Masks (masking, segmentation, spatial bounds)
-* simple_test_mask.f90
-* simple_test_msk_routines.f90
-* simple_test_otsu.f90
-* simple_test_bounds_from_mask3D.f90
-* simple_test_graphene_mask.f90
-* simple_test_nano_mask.f90
-* simple_test_ptcl_center.f90
-* simple_test_image_bin.f90
-
-# Optimize (LBFGS, LP, search strategies)
-* simple_test_lbfgsb.f90
-* simple_test_lbfgsb_cosine.f90
-* simple_test_opt_lp.f90
-* simple_test_lplims.f90
-* simple_test_lpstages.f90
-* simple_test_tree_srch.f90
+# network
+* socket_client
+* socket_comm_distr
+* socket_io
+* socket_server
 
 # Numerics (linear algebra, interpolation, core math)
-* simple_test_eigh.f90
-* simple_test_kbinterpol_fast.f90
-* simple_test_neigh.f90
-* simple_test_maxnloc.f90
+* eigh_test
+* kbinterpol_fast
+* maxnloc_test
+* neigh
 
-# Utils (CLI, strings, infrastructure, stats/ML-lite, misc)
-* simple_test_cmdline.f90
-* simple_test_stringmatch.f90
-* simple_test_ansi_colors.f90
-* simple_test_units.f90
-* simple_test_serialize.f90
-* simple_test_install.f90
-* simple_test_nice.f90
-* simple_test_binoris_io.f90
-* simple_test_binoris.f90
+# Optimize (LBFGS, LP, search strategies) 
+* lbfgsb
+* lbfgsb_cosine
+* lplims
+* lpstages_test
+* opt_lp
+* tree_srch
+
+# Parallel (OpenMP, OpenACC, coarrays, SIMD)
+* coarrays
+* openacc
+* openmp
+* simd
 
 # Stats/ML-like
-* simple_test_clustering.f90
-* simple_test_pca_all.f90
-* simple_test_pca_imgvar.f90
-* simple_test_class_sample.f90
-* simple_test_multinomal.f90
-* simple_test_extr_frac.f90
-* simple_test_eo_diff.f90
-* simple_test_ctf.f90
-* simple_test_sp_project.f90 
+* class_sample_test
+* clustering
+* ctf_test
+* eo_diff
+* extr_frac
+* multinomal
+* pca_all
+* pca_imgvar
+* sp_project
+
+# Utils (CLI, strings, infrastructure, stats/ML-lite, misc) 
+* ansi_colors
+* binoris
+* binoris_io
+* cmdline
+* install
+* nice
+* serialize
+* stringmatch
+* units
+          
