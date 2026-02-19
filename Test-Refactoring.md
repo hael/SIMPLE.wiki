@@ -21,7 +21,7 @@
 * mini_stream
 * simulated_workflow
 
-# IO (files, formats, stacks, STAR/MRC, parallel IO)
+# Input/Output (files, formats, stacks, STAR/MRC, parallel IO)
 * imgfile
 * inside_write
 * io
@@ -42,7 +42,7 @@
 * otsu_test
 * ptcl_center
 
-# network
+# Network
 * socket_client
 * socket_comm_distr
 * socket_io
