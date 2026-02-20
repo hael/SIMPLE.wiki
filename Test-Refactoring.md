@@ -1,5 +1,5 @@
 # Class (One per class) 
-* image
+* units
 
 # FFT (FFT-based correlation, frequency-domain ops) 
 * corrs2weights_test
