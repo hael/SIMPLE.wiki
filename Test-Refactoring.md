@@ -1,3 +1,6 @@
+# Class (One per class) 
+* image
+
 # FFT (FFT-based correlation, frequency-domain ops) 
 * corrs2weights_test
 * eval_polarftcc
