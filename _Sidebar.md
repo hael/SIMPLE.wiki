@@ -12,4 +12,5 @@
 **Performance**
 - [[Performance Refactoring|Performance-Refactoring]]
 - [[Test Refactoring|Test-Refactoring]]
+- [[Test Coverage per Class|Test Coverage per Class]]
 - [[User Interface Refactoring|UI-Refactoring]]
